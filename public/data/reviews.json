@@ -1,0 +1,50 @@
+[
+  {
+    "id": "rev-1",
+    "companyId": "comp-1",
+    "author": "Staff React Developer",
+    "rating": 5,
+    "text": "TechVibe has an amazing culture. The remote work policies are extremely flexible and the engineering team is top tier. The tech stack is modern and management truly respects developer input.",
+    "date": "June 2026"
+  },
+  {
+    "id": "rev-2",
+    "companyId": "comp-1",
+    "author": "Systems Engineer",
+    "rating": 4,
+    "text": "Great benefits and collaborative teammates. Sometimes communication across global timezones can be a bit tricky, but overall it is a solid company to grow your career.",
+    "date": "April 2026"
+  },
+  {
+    "id": "rev-3",
+    "companyId": "comp-2",
+    "author": "Lead Product Designer",
+    "rating": 5,
+    "text": "PixelPerfect is a designer's dream! The focus on pixel-perfection, design systems, and client delight creates an environment where design quality is never compromised. Creative freedom is highly encouraged.",
+    "date": "May 2026"
+  },
+  {
+    "id": "rev-4",
+    "companyId": "comp-3",
+    "author": "PPC Account Manager",
+    "rating": 4,
+    "text": "Fast-paced agency environment with great learning opportunities. The client projects are diverse, which helps you build skills quickly. Work-life balance is decent for an agency.",
+    "date": "March 2026"
+  },
+  {
+    "id": "rev-5",
+    "companyId": "comp-4",
+    "author": "Senior Financial Controller",
+    "rating": 4,
+    "text": "Apex Capital offers great compensation packages, bonuses, and professional career pathways. The work pressure can be high during auditing seasons, but the perks and team intelligence make up for it.",
+    "date": "February 2026"
+  },
+  {
+    "id": "rev-6",
+    "companyId": "comp-5",
+    "author": "ML Research Engineer",
+    "rating": 5,
+    "text": "If you want to work on cutting-edge deep learning systems, NeuraLink Labs is the place to be. The computing clusters are massive, the research scope is broad, and you get to collaborate with world-renowned AI minds.",
+    "date": "June 2026"
+  }
+]

@@ -1,0 +1,451 @@
+.resume-builder-page {
+  position: relative;
+  padding-top: 80px;
+}
+
+/* Resume Hero */
+.resume-hero {
+  position: relative;
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.resume-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 2.5rem;
+  padding: 3rem 2rem;
+}
+
+/* Form Wizard Styling */
+.builder-form-wrapper {
+  padding: 2.5rem;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  height: max-content;
+}
+
+.progress-timeline-bar {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.5rem;
+  overflow-x: auto;
+  gap: 1rem;
+}
+
+.step-bubble {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  flex: 1;
+  text-align: center;
+  min-width: 65px;
+}
+
+.bubble-icon-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid var(--border-input);
+  background: var(--bg-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.step-bubble span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.step-bubble.active .bubble-icon-box {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: rgba(79, 70, 229, 0.05);
+  box-shadow: 0 0 10px rgba(79, 70, 229, 0.1);
+}
+
+.step-bubble.active span {
+  color: var(--color-primary);
+}
+
+.step-bubble.completed .bubble-icon-box {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: #FFFFFF;
+}
+
+.step-bubble.completed span {
+  color: var(--color-success);
+}
+
+/* Step Form Body */
+.builder-form-body {
+  min-height: 420px;
+}
+
+.step-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.step-form h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  border-left: 4px solid var(--color-primary);
+  padding-left: 0.75rem;
+  line-height: 1.2;
+}
+
+.step-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-add-array {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.array-item-card {
+  padding: 1.5rem;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header-row h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.btn-remove {
+  background: none;
+  border: none;
+  color: var(--color-danger);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn-remove:hover {
+  opacity: 0.8;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-field.full-width {
+  grid-column: span 2;
+}
+
+.form-field label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-input);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.field-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.builder-actions-footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+  margin-top: 1rem;
+}
+
+.btn-wizard-nav {
+  padding: 0.75rem 1.75rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-input);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.btn-wizard-nav:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-wizard-nav:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Live CV Preview Styling */
+.resume-preview-wrapper {
+  padding: 2.25rem;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  height: max-content;
+}
+
+.preview-header-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1rem;
+}
+
+.preview-header-box h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.print-doc-btn {
+  border: 1px solid var(--border-input);
+  padding: 0.55rem 1.15rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: var(--bg-primary);
+}
+
+.print-doc-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--border-color);
+}
+
+/* Printable CV document variables overwrite to simulate real printed A4 sheet */
+.cv-document-printable {
+  background: #FFFFFF !important;
+  color: #1E293B !important;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  min-height: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  text-align: left;
+}
+
+.cv-header {
+  border-bottom: 2px solid #E2E8F0;
+  padding-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cv-header h1 {
+  font-size: 2.25rem;
+  color: #0F172A;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.cv-subtitle-title {
+  font-size: 1.15rem;
+  color: #4F46E5 !important;
+  font-weight: 700;
+}
+
+.cv-contact-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: #64748B;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.cv-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cv-heading {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  color: #0F172A;
+  border-bottom: 1px solid #E2E8F0;
+  padding-bottom: 0.35rem;
+  letter-spacing: 0.08em;
+  font-weight: 800;
+}
+
+.cv-body-text {
+  font-size: 0.85rem;
+  color: #334155;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.cv-item-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cv-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cv-item-header h5 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.cv-date {
+  font-size: 0.8rem;
+  color: #64748B;
+  font-weight: 600;
+}
+
+.cv-company-sub {
+  font-size: 0.85rem;
+  color: #4F46E5;
+  font-weight: 700;
+}
+
+.cv-skills-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.cv-skill-pill {
+  font-size: 0.8rem;
+  background: #F8FAFC;
+  color: #334155;
+  border: 1px solid #E2E8F0;
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Print Overrides */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printableCV, #printableCV * {
+    visibility: visible;
+  }
+  #printableCV {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+/* Responsive Queries */
+@media (max-width: 991px) {
+  .resume-container {
+    grid-template-columns: 1fr;
+    padding: 2rem 1rem;
+  }
+  
+  .resume-preview-wrapper {
+    order: 1; /* Form goes first on mobile, preview goes under */
+  }
+}
+
+@media (max-width: 576px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-field.full-width {
+    grid-column: span 1;
+  }
+  
+  .cv-document-printable {
+    padding: 1.5rem;
+  }
+}

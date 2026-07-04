@@ -1,0 +1,227 @@
+{
+  "candidate": {
+    "name": "Alex Carter",
+    "title": "React & Frontend Developer",
+    "email": "alex.carter@jobsphere.com",
+    "phone": "+1 (555) 234-5678",
+    "location": "San Jose, CA",
+    "avatar": "AC",
+    "avatarColor": "from-indigo-500 to-purple-600",
+    "bio": "Passionate React developer with 3+ years of professional experience building responsive, highly functional user interfaces. Skilled in modern ES6+ Javascript, CSS Grid/Flexbox, state management, and Framer Motion.",
+    "completionRate": 85,
+    "skills": ["React", "JavaScript", "HTML5", "CSS3", "Git", "Redux", "Zustand", "Figma"],
+    "experience": [
+      {
+        "role": "Frontend Developer",
+        "company": "DigitalCraft Co.",
+        "duration": "2024 - Present",
+        "details": "Developing responsive eCommerce web applications, optimizing component load times by 25%, and maintaining atomic CSS design tokens."
+      },
+      {
+        "role": "Junior Frontend Engineer",
+        "company": "WebStart Inc.",
+        "duration": "2023 - 2024",
+        "details": "Integrated public API endpoints into client dashboards, authored comprehensive Jest tests, and implemented pixel-perfect mobile-first designs."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. in Computer Science",
+        "school": "San Jose State University",
+        "year": "2019 - 2023"
+      }
+    ],
+    "projects": [
+      {
+        "title": "CryptoTracker",
+        "tech": "React, Axios, Chart.js",
+        "description": "A dynamic dashboard showing cryptocurrency rates, historical analysis graphs, and localized transaction trackers."
+      }
+    ],
+    "certificates": [
+      {
+        "name": "Advanced React Frameworks Certificate",
+        "issuer": "Coursera / Meta",
+        "year": "2024"
+      }
+    ],
+    "dashboardStats": {
+      "appliedCount": 12,
+      "savedCount": 5,
+      "interviewsCount": 2
+    },
+    "appliedJobs": [
+      {
+        "id": "app-1",
+        "jobId": "job-1",
+        "jobTitle": "Senior React Developer",
+        "companyName": "TechVibe Solutions",
+        "appliedDate": "2026-06-25",
+        "status": "Shortlisted"
+      },
+      {
+        "id": "app-2",
+        "jobId": "job-3",
+        "jobTitle": "Digital Marketing Specialist",
+        "companyName": "GrowthFlow Media",
+        "appliedDate": "2026-06-20",
+        "status": "Interviewing"
+      },
+      {
+        "id": "app-3",
+        "jobId": "job-6",
+        "jobTitle": "Healthcare Product Manager",
+        "companyName": "MedLife Health Tech",
+        "appliedDate": "2026-06-15",
+        "status": "Applied"
+      },
+      {
+        "id": "app-4",
+        "jobId": "job-7",
+        "jobTitle": "Corporate Account Executive",
+        "companyName": "SaaSify Inc.",
+        "appliedDate": "2026-06-10",
+        "status": "Rejected"
+      }
+    ],
+    "savedJobIds": ["job-1", "job-4", "job-5"],
+    "recentActivities": [
+      {
+        "id": "act-1",
+        "type": "apply",
+        "message": "Applied to Senior React Developer at TechVibe Solutions",
+        "time": "2 hours ago"
+      },
+      {
+        "id": "act-2",
+        "type": "save",
+        "message": "Saved Financial Analyst at Apex Capital Group",
+        "time": "Yesterday"
+      },
+      {
+        "id": "act-3",
+        "type": "interview",
+        "message": "Scheduled interview with GrowthFlow Media",
+        "time": "3 days ago"
+      },
+      {
+        "id": "act-4",
+        "type": "profile",
+        "message": "Added Coursera certificate to profile",
+        "time": "5 days ago"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "not-1",
+        "title": "Application Status Updated",
+        "message": "Your application to TechVibe Solutions has been updated to Shortlisted.",
+        "time": "2 hours ago",
+        "unread": true
+      },
+      {
+        "id": "not-2",
+        "title": "New Job Match Alert",
+        "message": "A new Senior React Developer role in your area was just posted by TechVibe Solutions.",
+        "time": "1 day ago",
+        "unread": false
+      },
+      {
+        "id": "not-3",
+        "title": "Interview Invitation",
+        "message": "GrowthFlow Media invited you to a technical panel interview scheduled for next Monday.",
+        "time": "3 days ago",
+        "unread": false
+      }
+    ]
+  },
+  "employer": {
+    "name": "Sarah Jenkins",
+    "role": "Director of Talent Acquisition",
+    "companyName": "TechVibe Solutions",
+    "avatar": "SJ",
+    "avatarColor": "from-teal-500 to-emerald-600",
+    "dashboardStats": {
+      "totalJobs": 4,
+      "applicants": 84,
+      "shortlisted": 18,
+      "rejected": 45
+    },
+    "jobsList": [
+      {
+        "id": "job-1",
+        "title": "Senior React Developer",
+        "location": "San Francisco, CA",
+        "workMode": "Remote",
+        "status": "Active",
+        "applicantsCount": 24,
+        "datePosted": "2026-06-26"
+      },
+      {
+        "id": "job-8",
+        "title": "Junior Web Developer",
+        "location": "San Francisco, CA",
+        "workMode": "Hybrid",
+        "status": "Active",
+        "applicantsCount": 42,
+        "datePosted": "2026-06-20"
+      },
+      {
+        "id": "job-custom-1",
+        "title": "Product Marketing Manager",
+        "location": "Remote",
+        "workMode": "Remote",
+        "status": "Active",
+        "applicantsCount": 18,
+        "datePosted": "2026-06-10"
+      },
+      {
+        "id": "job-custom-2",
+        "title": "Lead DevOps Engineer",
+        "location": "San Francisco, CA",
+        "workMode": "Onsite",
+        "status": "Draft",
+        "applicantsCount": 0,
+        "datePosted": "2026-06-05"
+      }
+    ],
+    "recentApplicants": [
+      {
+        "id": "ra-1",
+        "name": "David Miller",
+        "role": "Senior React Developer",
+        "matchScore": 92,
+        "appliedDate": "Today",
+        "status": "Shortlisted",
+        "email": "david.m@gmail.com"
+      },
+      {
+        "id": "ra-2",
+        "name": "Emma Watson",
+        "role": "Junior Web Developer",
+        "matchScore": 78,
+        "appliedDate": "Yesterday",
+        "status": "Applied",
+        "email": "emma.w@outlook.com"
+      },
+      {
+        "id": "ra-3",
+        "name": "Robert Downey",
+        "role": "Senior React Developer",
+        "matchScore": 65,
+        "appliedDate": "2 days ago",
+        "status": "Rejected",
+        "email": "robert.d@iron.com"
+      },
+      {
+        "id": "ra-4",
+        "name": "Sophia Lauren",
+        "role": "Product Marketing Manager",
+        "matchScore": 88,
+        "appliedDate": "3 days ago",
+        "status": "Applied",
+        "email": "sophia.lauren@yahoo.com"
+      }
+    ]
+  }
+}

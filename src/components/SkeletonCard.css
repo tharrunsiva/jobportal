@@ -1,0 +1,121 @@
+.skeleton-card {
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.skeleton-card.list {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.skeleton-header {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  width: 100%;
+}
+
+.skeleton-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.skeleton-title-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-grow: 1;
+}
+
+.skeleton-title {
+  height: 20px;
+  width: 60%;
+}
+
+.skeleton-company {
+  height: 14px;
+  width: 35%;
+}
+
+.skeleton-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.skeleton-card.list .skeleton-body {
+  flex-direction: row;
+  align-items: center;
+  flex-grow: 2;
+  gap: 2rem;
+  margin-left: 2rem;
+}
+
+.skeleton-info {
+  height: 14px;
+  width: 70%;
+}
+
+.skeleton-description {
+  height: 35px;
+  width: 100%;
+}
+
+.skeleton-card.list .skeleton-description {
+  display: none; /* Hide snippet on list views for skeletons */
+}
+
+.skeleton-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 0.5rem;
+}
+
+.skeleton-card.list .skeleton-footer {
+  flex-direction: row;
+  justify-content: flex-end;
+  flex-grow: 1;
+  width: auto;
+  gap: 1rem;
+}
+
+.skeleton-badge {
+  height: 24px;
+  width: 70px;
+  border-radius: 9999px;
+}
+
+.skeleton-btn {
+  height: 38px;
+  width: 110px;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .skeleton-card.list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .skeleton-card.list .skeleton-body {
+    flex-direction: column;
+    margin-left: 0;
+    width: 100%;
+  }
+  
+  .skeleton-card.list .skeleton-footer {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

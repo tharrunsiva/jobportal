@@ -1,0 +1,143 @@
+[
+  {
+    "id": "comp-1",
+    "name": "TechVibe Solutions",
+    "logoInitials": "TV",
+    "logoColor": "from-blue-600 to-cyan-500",
+    "coverGradient": "from-indigo-950 via-slate-900 to-indigo-900",
+    "about": "TechVibe Solutions is a fast-growing global provider of enterprise cloud computing, software-as-a-service platforms, and remote infrastructure. Founded in 2018, we build scalable software systems that empower modern enterprises to streamline workflows and integrate secure collaboration tools.",
+    "industry": "Tech / SaaS",
+    "website": "https://techvibe.io",
+    "employees": "500 - 1,000",
+    "rating": 4.6,
+    "benefits": [
+      "Full Medical & Dental coverage",
+      "Flexible Remote Work policies",
+      "Generous Stock Options & Equity",
+      "Annual Health & Wellness allowance",
+      "Home Office Stipend"
+    ],
+    "openPositions": 2,
+    "reviewsCount": 142
+  },
+  {
+    "id": "comp-2",
+    "name": "PixelPerfect Studios",
+    "logoInitials": "PP",
+    "logoColor": "from-purple-600 to-pink-500",
+    "coverGradient": "from-purple-950 via-slate-900 to-pink-950",
+    "about": "PixelPerfect Studios is an award-winning creative design agency. We partner with the world's most exciting startups and established consumer brands to craft memorable user interfaces, robust design systems, and beautiful product visual stories.",
+    "industry": "Creative Agency",
+    "website": "https://pixelperfect.studio",
+    "employees": "50 - 200",
+    "rating": 4.8,
+    "benefits": [
+      "401(k) Retirement matching",
+      "Unlimited creative learning budget",
+      "Regular team retreats and design summits",
+      "Comprehensive mental health resources"
+    ],
+    "openPositions": 1,
+    "reviewsCount": 64
+  },
+  {
+    "id": "comp-3",
+    "name": "GrowthFlow Media",
+    "logoInitials": "GF",
+    "logoColor": "from-emerald-600 to-teal-500",
+    "coverGradient": "from-emerald-950 via-slate-900 to-teal-950",
+    "about": "GrowthFlow Media is a full-service digital marketing, user acquisition, and advertising tech agency. We leverage data analytics and marketing automation to accelerate user growth for top mobile apps and SaaS clients across North America.",
+    "industry": "Digital Marketing",
+    "website": "https://growthflow.media",
+    "employees": "150 - 300",
+    "rating": 4.3,
+    "benefits": [
+      "Performance-based bonuses",
+      "Weekly home fitness reimbursement",
+      "Flexible PTO & Mental Health Days",
+      "Complimentary high-spec work gear"
+    ],
+    "openPositions": 1,
+    "reviewsCount": 38
+  },
+  {
+    "id": "comp-4",
+    "name": "Apex Capital Group",
+    "logoInitials": "AC",
+    "logoColor": "from-amber-600 to-orange-500",
+    "coverGradient": "from-amber-950 via-slate-900 to-orange-950",
+    "about": "Apex Capital Group is a leading asset management and corporate financial advisory firm. We oversee diverse portfolios in emerging tech, real estate, and global equities, delivering market-beating returns to institutional partners.",
+    "industry": "Investment Banking",
+    "website": "https://apexcapital.com",
+    "employees": "1,000 - 5,000",
+    "rating": 4.1,
+    "benefits": [
+      "Competitive yearly bonus pools",
+      "Commuter and transit subsidies",
+      "Premium retirement planning programs",
+      "Onsite gym and executive chef lunches"
+    ],
+    "openPositions": 1,
+    "reviewsCount": 210
+  },
+  {
+    "id": "comp-5",
+    "name": "NeuraLink Labs",
+    "logoInitials": "NL",
+    "logoColor": "from-indigo-600 to-violet-500",
+    "coverGradient": "from-slate-900 via-violet-950 to-indigo-950",
+    "about": "NeuraLink Labs is an AI research institute focused on large-scale machine learning, deep neural network optimization, and reinforcement learning engines. We build foundational AI architectures that drive next-generation intelligence technologies.",
+    "industry": "AI Research / DeepTech",
+    "website": "https://neuralinklabs.ai",
+    "employees": "100 - 250",
+    "rating": 4.9,
+    "benefits": [
+      "Top-tier equity options packages",
+      "Unlimited academic research budget",
+      "100% covered health, dental, vision plans",
+      "State-of-the-art developer workstation setups"
+    ],
+    "openPositions": 1,
+    "reviewsCount": 55
+  },
+  {
+    "id": "comp-6",
+    "name": "MedLife Health Tech",
+    "logoInitials": "ML",
+    "logoColor": "from-cyan-600 to-blue-500",
+    "coverGradient": "from-cyan-950 via-slate-900 to-blue-950",
+    "about": "MedLife Health Tech designs secure, regulatory-compliant patient portals, telehealth platforms, and automated clinical documentation tools. Our goal is to connect patients with clinical care networks seamlessly and securely.",
+    "industry": "Healthcare Tech / SaaS",
+    "website": "https://medlifehealth.com",
+    "employees": "300 - 600",
+    "rating": 4.5,
+    "benefits": [
+      "Comprehensive medical plans & mental health coaching",
+      "Extended family and parental leave",
+      "Education match and tuition financing assistance",
+      "Retirement planning & 401(k) programs"
+    ],
+    "openPositions": 1,
+    "reviewsCount": 82
+  },
+  {
+    "id": "comp-7",
+    "name": "SaaSify Inc.",
+    "logoInitials": "SI",
+    "logoColor": "from-rose-600 to-pink-500",
+    "coverGradient": "from-rose-950 via-slate-900 to-pink-950",
+    "about": "SaaSify Inc. is a leading provider of B2B CRM and automated customer engagement platforms. Our suite of sales tools helps corporate account executives capture customer sentiment, run interactive product demos, and finalize subscriptions.",
+    "industry": "Enterprise SaaS",
+    "website": "https://saasify.com",
+    "employees": "400 - 800",
+    "rating": 4.4,
+    "benefits": [
+      "Uncapped sales commission plans",
+      "Full remote-work stipend",
+      "Quarterly sales summits and retreats",
+      "Unlimited sick leave & flexible vacation"
+    ],
+    "openPositions": 1,
+    "reviewsCount": 94
+  }
+]

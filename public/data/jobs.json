@@ -1,0 +1,306 @@
+[
+  {
+    "id": "job-1",
+    "title": "Senior React Developer",
+    "companyName": "TechVibe Solutions",
+    "companyId": "comp-1",
+    "logoColor": "from-blue-600 to-cyan-500",
+    "logoInitials": "TV",
+    "salary": "$130,000 - $160,000",
+    "salaryMin": 130000,
+    "salaryMax": 160000,
+    "experience": "5+ Years",
+    "experienceLevel": "Senior",
+    "location": "San Francisco, CA",
+    "jobType": "Full-time",
+    "postedDate": "1 day ago",
+    "category": "IT",
+    "workMode": "Remote",
+    "description": "We are seeking a Senior React Developer to join our core product team. You will lead the development of our flagship cloud platform, implementing clean, accessible, and performant React applications that delight millions of active users daily.",
+    "responsibilities": [
+      "Architect and implement reusable, high-performance React component libraries.",
+      "Collaborate with UX designers to translate pixel-perfect designs into interactive web applications.",
+      "Optimize web application performance for maximum speed, scalability, and accessibility (A11y).",
+      "Mentor junior and mid-level developers through code reviews and constructive feedback."
+    ],
+    "requirements": [
+      "5+ years of experience building modern SPA React web applications.",
+      "Expert knowledge of HTML5, CSS3, ES6+ JavaScript, and state management (Redux, Zustand, Context).",
+      "Familiarity with CSS-in-JS, TailwindCSS, or CSS Modules.",
+      "Experience with automated testing tools like Jest, React Testing Library, or Cypress."
+    ],
+    "benefits": [
+      "Competitive salary & performance bonuses",
+      "Comprehensive medical, dental, and vision insurance",
+      "Unlimited Paid Time Off (PTO)",
+      "Home office setup stipend ($1,500)"
+    ],
+    "skills": ["React", "JavaScript", "Redux", "Zustand", "TailwindCSS", "CSS3", "Git"]
+  },
+  {
+    "id": "job-2",
+    "title": "Lead UI/UX Designer",
+    "companyName": "PixelPerfect Studios",
+    "companyId": "comp-2",
+    "logoColor": "from-purple-600 to-pink-500",
+    "logoInitials": "PP",
+    "salary": "$110,000 - $140,000",
+    "salaryMin": 110000,
+    "salaryMax": 140000,
+    "experience": "4+ Years",
+    "experienceLevel": "Mid-Senior",
+    "location": "New York, NY",
+    "jobType": "Full-time",
+    "postedDate": "2 days ago",
+    "category": "Design",
+    "workMode": "Hybrid",
+    "description": "PixelPerfect is looking for a creative Lead UI/UX Designer. You will be responsible for creating modern user journeys, mockups, design systems, and wireframes for highly polished consumer applications.",
+    "responsibilities": [
+      "Conduct user research, design reviews, and usability testing studies.",
+      "Produce wireframes, interactive prototypes, and high-fidelity mockups.",
+      "Maintain and expand our corporate style guide and visual design system.",
+      "Present design concepts to stakeholders and advocate for user-centered principles."
+    ],
+    "requirements": [
+      "4+ years of professional UX/UI design experience with a stellar online portfolio.",
+      "Expertise in design software such as Figma, Sketch, and Adobe Creative Cloud.",
+      "Solid understanding of material design, iOS human interface guidelines, and responsive design.",
+      "Basic understanding of HTML/CSS is a plus."
+    ],
+    "benefits": [
+      "Premium health coverage & wellness programs",
+      "401(k) retirement match of 4%",
+      "Annual education budget ($2,000)",
+      "Weekly team lunches and offsites"
+    ],
+    "skills": ["Figma", "UI Design", "UX Research", "Wireframing", "Prototyping", "Adobe Suite"]
+  },
+  {
+    "id": "job-3",
+    "title": "Digital Marketing Specialist",
+    "companyName": "GrowthFlow Media",
+    "companyId": "comp-3",
+    "logoColor": "from-emerald-600 to-teal-500",
+    "logoInitials": "GF",
+    "salary": "$75,000 - $95,000",
+    "salaryMin": 75000,
+    "salaryMax": 95000,
+    "experience": "2+ Years",
+    "experienceLevel": "Mid",
+    "location": "Austin, TX",
+    "jobType": "Full-time",
+    "postedDate": "3 days ago",
+    "category": "Marketing",
+    "workMode": "Remote",
+    "description": "We are hiring a Digital Marketing Specialist to lead our organic and paid acquisition efforts. You will manage digital advertising campaigns, SEO optimization, and social media engagements to boost brand awareness and lead generation.",
+    "responsibilities": [
+      "Plan, execute, and monitor SEO, SEM, and PPC marketing campaigns.",
+      "Manage social media accounts, content schedules, and community engagements.",
+      "Write engaging marketing copy for ads, landing pages, and newsletters.",
+      "Analyze marketing data and produce weekly performance reports using Google Analytics."
+    ],
+    "requirements": [
+      "2+ years of experience in digital marketing, SEO, or content writing.",
+      "Proficiency with Google Ads, Facebook Ads Manager, and Google Analytics.",
+      "Excellent copywriting, verbal communication, and data reporting skills.",
+      "Knowledge of SEO keyword tools (Ahrefs, SEMrush) is highly desirable."
+    ],
+    "benefits": [
+      "Competitive salary & quarterly bonuses",
+      "Flexible working hours & mental health days",
+      "Subsidized gym memberships",
+      "Latest Macbook Pro & peripherals provided"
+    ],
+    "skills": ["SEO", "Google Ads", "SEM", "Google Analytics", "Copywriting", "Social Media"]
+  },
+  {
+    "id": "job-4",
+    "title": "Financial Analyst",
+    "companyName": "Apex Capital Group",
+    "companyId": "comp-4",
+    "logoColor": "from-amber-600 to-orange-500",
+    "logoInitials": "AC",
+    "salary": "$90,000 - $115,000",
+    "salaryMin": 90000,
+    "salaryMax": 115000,
+    "experience": "3+ Years",
+    "experienceLevel": "Mid-Senior",
+    "location": "Chicago, IL",
+    "jobType": "Full-time",
+    "postedDate": "4 days ago",
+    "category": "Finance",
+    "workMode": "Onsite",
+    "description": "Apex Capital Group is looking for a data-driven Financial Analyst to support our asset management team. You will prepare financial models, analyze market trends, and identify risk metrics for active investments.",
+    "responsibilities": [
+      "Develop and maintain complex financial forecasting models.",
+      "Conduct industry market research and evaluate investment portfolios.",
+      "Prepare monthly, quarterly, and annual financial reporting packages.",
+      "Collaborate with executive teams on budget planning and capital allocations."
+    ],
+    "requirements": [
+      "3+ years of experience in corporate finance, investment banking, or auditing.",
+      "Strong proficiency in Microsoft Excel, financial modeling, and SQL database queries.",
+      "Bachelor's degree in Finance, Accounting, Economics, or related fields.",
+      "CFA candidate or charterholder is a strong asset."
+    ],
+    "benefits": [
+      "High-paying performance bonuses",
+      "Comprehensive insurance packages",
+      "Commuter and transit benefits",
+      "Generous pension plan contributions"
+    ],
+    "skills": ["Financial Modeling", "Excel", "SQL", "Forecasting", "Data Analysis", "Risk Assessment"]
+  },
+  {
+    "id": "job-5",
+    "title": "AI Research Engineer",
+    "companyName": "NeuraLink Labs",
+    "companyId": "comp-5",
+    "logoColor": "from-indigo-600 to-violet-500",
+    "logoInitials": "NL",
+    "salary": "$180,000 - $220,000",
+    "salaryMin": 180000,
+    "salaryMax": 220000,
+    "experience": "6+ Years",
+    "experienceLevel": "Senior",
+    "location": "Boston, MA",
+    "jobType": "Full-time",
+    "postedDate": "5 days ago",
+    "category": "Engineering",
+    "workMode": "Remote",
+    "description": "Join our AI research laboratory to push the boundaries of large language models and reinforcement learning. You will work on pre-training, fine-tuning, and optimizing neural networks for deployment at global scale.",
+    "responsibilities": [
+      "Design, train, and evaluate novel deep learning architectures.",
+      "Optimize model training pipelines for multi-GPU configurations (PyTorch, Jax).",
+      "Publish key findings at international AI conferences (NeurIPS, ICML, CVPR).",
+      "Translate research breakthroughs into production-ready software components."
+    ],
+    "requirements": [
+      "Master's or Ph.D. in Computer Science, Machine Learning, or Mathematics.",
+      "3+ years of hands-on experience training large-scale deep learning models.",
+      "Expertise in Python, PyTorch, CUDA programming, and cloud infrastructure (AWS/GCP).",
+      "Strong foundation in linear algebra, calculus, and probability."
+    ],
+    "benefits": [
+      "Top-tier industry salary & equity packages",
+      "Unlimited educational and conference budget",
+      "Platinum health, dental, and vision coverage",
+      "Premium remote office funding"
+    ],
+    "skills": ["Python", "PyTorch", "Deep Learning", "Machine Learning", "CUDA", "TensorFlow", "NLP"]
+  },
+  {
+    "id": "job-6",
+    "title": "Healthcare Product Manager",
+    "companyName": "MedLife Health Tech",
+    "companyId": "comp-6",
+    "logoColor": "from-cyan-600 to-blue-500",
+    "logoInitials": "ML",
+    "salary": "$125,000 - $155,000",
+    "salaryMin": 125000,
+    "salaryMax": 155000,
+    "experience": "4+ Years",
+    "experienceLevel": "Mid-Senior",
+    "location": "Boston, MA",
+    "jobType": "Full-time",
+    "postedDate": "1 week ago",
+    "category": "Healthcare",
+    "workMode": "Hybrid",
+    "description": "MedLife Health Tech is seeking a Product Manager to lead our patient portal initiatives. You will define the product roadmap, gather requirements from clinicians, and coordinate engineering cycles.",
+    "responsibilities": [
+      "Own the end-to-end product development lifecycle for our clinical software applications.",
+      "Write detailed product requirement documents (PRDs) and user stories.",
+      "Coordinate cross-functionally across engineering, regulatory compliance, and clinical teams.",
+      "Analyze patient user feedback and telemetry to iterate on app usability."
+    ],
+    "requirements": [
+      "4+ years of product management experience, preferably in healthcare or SaaS.",
+      "Familiarity with medical compliance guidelines (HIPAA, FDA software regulations).",
+      "Strong agile/scrum methodology experience.",
+      "Outstanding communication and data-driven prioritization skills."
+    ],
+    "benefits": [
+      "Excellent medical, dental, and mental health coverage",
+      "Generous family leave policies",
+      "Annual learning allowance",
+      "Matching 401(k) plan"
+    ],
+    "skills": ["Product Management", "Agile", "Scrum", "HIPAA", "SaaS", "Roadmapping"]
+  },
+  {
+    "id": "job-7",
+    "title": "Corporate Account Executive",
+    "companyName": "SaaSify Inc.",
+    "companyId": "comp-7",
+    "logoColor": "from-rose-600 to-pink-500",
+    "logoInitials": "SI",
+    "salary": "$95,000 - $120,000",
+    "salaryMin": 95000,
+    "salaryMax": 120000,
+    "experience": "3+ Years",
+    "experienceLevel": "Mid",
+    "location": "Seattle, WA",
+    "jobType": "Full-time",
+    "postedDate": "1 week ago",
+    "category": "Sales",
+    "workMode": "Remote",
+    "description": "SaaSify Inc. is seeking an energetic Corporate Account Executive. You will drive enterprise-level software sales, managing the complete sales funnel from prospecting and product demo to contract closing.",
+    "responsibilities": [
+      "Prospect, qualify, and build a robust sales pipeline of enterprise accounts.",
+      "Deliver persuasive, high-impact product demonstrations to C-level executives.",
+      "Negotiate and close software subscription agreements and service terms.",
+      "Collaborate with the Customer Success team to facilitate seamless onboarding."
+    ],
+    "requirements": [
+      "3+ years of experience in B2B tech sales or account management.",
+      "Proven track record of meeting or exceeding quarterly quotas.",
+      "Experience using CRM software (Salesforce, HubSpot) and prospecting tools.",
+      "Superb negotiation, presentation, and relationship-building skills."
+    ],
+    "benefits": [
+      "Uncapped commission structure",
+      "Comprehensive medical coverage",
+      "Annual sales summit trips for top performers",
+      "Cell phone and internet reimbursement"
+    ],
+    "skills": ["B2B Sales", "Salesforce", "Negotiation", "Prospecting", "Product Demos", "CRM"]
+  },
+  {
+    "id": "job-8",
+    "title": "Junior Web Developer",
+    "companyName": "TechVibe Solutions",
+    "companyId": "comp-1",
+    "logoColor": "from-blue-600 to-cyan-500",
+    "logoInitials": "TV",
+    "salary": "$60,000 - $80,000",
+    "salaryMin": 60000,
+    "salaryMax": 80000,
+    "experience": "Entry Level",
+    "experienceLevel": "Entry",
+    "location": "San Francisco, CA",
+    "jobType": "Full-time",
+    "postedDate": "1 week ago",
+    "category": "IT",
+    "workMode": "Hybrid",
+    "description": "TechVibe Solutions is looking for a passionate Junior Web Developer to join our web team. You will support the maintenance of client-facing websites, build interactive UI components, and fix frontend bugs.",
+    "responsibilities": [
+      "Develop and maintain landing pages and user interfaces using HTML, CSS, and React.",
+      "Fix frontend bugs and test across multiple browser versions.",
+      "Participate in daily standups and sprint planning sessions.",
+      "Learn and apply frontend best practices under senior engineers' guidance."
+    ],
+    "requirements": [
+      "0-2 years of experience or graduation from a software boot camp / CS degree.",
+      "Strong foundational skills in HTML5, CSS3, JavaScript, and React.",
+      "Basic understanding of Git and version control pipelines.",
+      "Eagerness to learn, collaborate, and receive constructive feedback."
+    ],
+    "benefits": [
+      "Comprehensive healthcare options",
+      "Mentorship program and 1-on-1 career training",
+      "Flexible PTO",
+      "Generous hardware allowance"
+    ],
+    "skills": ["HTML5", "CSS3", "JavaScript", "React", "Git", "Bootstrap"]
+  }
+]
